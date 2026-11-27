@@ -1,17 +1,77 @@
 Abdul Jabbar
 ===========
 
-I'm a PhD researcher in Electrical and Computer Systems Engineering at Monash University in Melbourne. I study how heart sounds, single-lead ECGs and clinical symptoms can help screen children for congenital heart disease (CHD), particularly in places where echocardiography is hard to access. I expect to complete my PhD in mid-2027.
+<h3>🏠 <a href="https://www.monash.edu/engineering/abduljabbar">Home Page</a></h3>
 
-What I'm working on
+<h3><em>Affiliations</em></h3>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="195">
+      <a href="https://www.monash.edu/"><img src="./monash-university.jpg" height="68" alt="Monash University logo"><br>Monash University</a><br>
+      <sub>PhD · Melbourne, Australia</sub>
+    </td>
+    <td align="center" valign="top" width="270">
+      <a href="https://www.monash.edu/bspl"><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1fa7a.svg" height="68" alt="Stethoscope"><br>Biomedical Signal Processing Lab</a><br>
+      <sub>PhD research group · Australia</sub>
+    </td>
+    <td align="center" valign="top" width="195">
+      <a href="https://www.uetpeshawar.edu.pk/"><img src="./uet-peshawar.png" height="68" alt="UET Peshawar crest"><br>UET Peshawar</a><br>
+      <sub>BEng and master’s · Pakistan</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+🛠️ Technology Stack
 -------------------
+
+<p>
+  <a href="https://www.python.org/" title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" width="34" height="34"></a> &nbsp;
+  <a href="https://pytorch.org/" title="PyTorch"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="34" height="34"></a> &nbsp;
+  <a href="https://huggingface.co/docs/transformers" title="Hugging Face Transformers"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face Transformers" width="34" height="34"></a> &nbsp;
+  <a href="https://numpy.org/" title="NumPy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" alt="NumPy" width="34" height="34"></a> &nbsp;
+  <a href="https://scipy.org/" title="SciPy"><img src="https://scipy.org/images/logo.svg" alt="SciPy" width="34" height="34"></a> &nbsp;
+  <a href="https://pandas.pydata.org/" title="pandas"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" alt="pandas" width="34" height="34"></a> &nbsp;
+  <a href="https://scikit-learn.org/stable/" title="scikit-learn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="34" height="34"></a> &nbsp;
+  <a href="https://www.mathworks.com/products/matlab.html" title="MATLAB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matlab/matlab-original.svg" alt="MATLAB" width="34" height="34"></a> &nbsp;
+  <a href="https://matplotlib.org/" title="Matplotlib"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="34" height="34"></a> &nbsp;
+  <a href="https://jupyter.org/" title="Jupyter"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="34" height="34"></a> &nbsp;
+  <a href="https://git-scm.com/" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" width="34" height="34"></a>
+</p>
+
+🎯 Research Focus Areas
+-----------------------
+
+<div align="center">
+<table>
+  <thead>
+    <tr><th>Biomedical Signals</th><th>Machine Learning</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center">🩺 Heart sounds (PCG)</td><td align="center">🎧 Audio transformers</td></tr>
+    <tr><td align="center">📈 Single-lead ECG</td><td align="center">🧠 ECG foundation models</td></tr>
+    <tr><td align="center">📋 Clinical symptoms</td><td align="center">🔗 Multimodal learning</td></tr>
+    <tr><td align="center">🫀 CHD subtypes</td><td align="center">🏷️ Multilabel classification</td></tr>
+    <tr><td align="center">🎙️ Signal quality</td><td align="center">🔍 Explainability and uncertainty</td></tr>
+  </tbody>
+</table>
+</div>
+
+---
+
+🔬 Current PhD Work
+-------------------
+
+I'm a PhD researcher in Electrical and Computer Systems Engineering at Monash University in Melbourne. I study how heart sounds, single-lead ECGs and clinical symptoms can help screen children for congenital heart disease (CHD), particularly in places where echocardiography is hard to access. I expect to complete my PhD in mid-2027.
 
 * **Recognising more than one heart defect.** I'm testing whether an audio transformer can identify atrial and ventricular septal defects, patent ductus arteriosus and tetralogy of Fallot from heart sounds. When a child has two diagnoses, I evaluate whether the model recognises each one.
 * **Adapting ECG foundation models for children.** I'm exploring how well pretrained models transfer to pediatric single-lead ECGs and whether age helps explain differences in their predictions.
 * **Understanding when a prediction is reliable.** I study how background noise, a poor recording or a missing signal changes a model's prediction, and whether signal quality and model uncertainty can flag those cases.
 
-Selected research
------------------
+📚 Selected Research
+--------------------
 
 * **Combining heart sounds, ECGs and symptoms.** My colleagues and I developed MMMuLNet and evaluated it on 751 children in Bangladesh. Combining all three inputs gave 94.5% accuracy in ten-fold patient-wise cross-validation. [IEEE Journal of Biomedical and Health Informatics, 2026](https://doi.org/10.1109/JBHI.2026.3720447)
 * **Screening with a digital stethoscope.** We tested how performance changed across recording sites on the chest, on noisy recordings and on two external heart sound datasets. [Scientific Reports, 2026](https://doi.org/10.1038/s41598-026-52029-1)
