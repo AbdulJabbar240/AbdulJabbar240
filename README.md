@@ -61,6 +61,15 @@ Abdul Jabbar
 
 ---
 
+💻 Research Code
+----------------
+
+**30 November 2026** · [Heart sound murmur detection under noise](https://github.com/AbdulJabbar240/pcg-noise-benchmark)
+
+A reproducible PyTorch benchmark on heart sounds from 200 CirCor participants. Compare two waveform CNNs with a spectral baseline and see how added noise changes sensitivity and specificity. [Experiment report](https://github.com/AbdulJabbar240/pcg-noise-benchmark/blob/main/REPORT.md)
+
+---
+
 🔬 Current PhD Work
 -------------------
 
