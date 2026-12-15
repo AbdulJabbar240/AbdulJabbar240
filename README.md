@@ -64,6 +64,8 @@ Abdul Jabbar
 💻 Research Code
 ----------------
 
+**15 December 2026** · [Detecting simulated motion in cardiac MR slices](https://github.com/AbdulJabbar240/pediatric-cmr-slice-review)
+
 **7 December 2026** · [How polarity reversal affects pediatric single-lead ECG rhythm classification](https://github.com/AbdulJabbar240/pediatric-ecg-polarity)
 
 **30 November 2026** · [Heart sound murmur detection under noise](https://github.com/AbdulJabbar240/pcg-noise-benchmark)
